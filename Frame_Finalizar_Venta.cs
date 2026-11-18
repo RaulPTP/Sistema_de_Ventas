@@ -1,0 +1,52 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Text;
+using System.Windows.Forms;
+
+namespace Proyecto_de_Ventas
+{
+    public partial class Frame_Finalizar_Venta : UserControl
+    {
+        public Frame_Finalizar_Venta()
+        {
+            InitializeComponent();
+        }
+
+
+        // EN ESTE CODIGO DE AQUI SE PROGAMARA TODA LA LOGICA DE EL BOTON 
+        // BOTON ATRAS
+
+        //==========================================================//
+        //                B O T O N     A T R A S                  //
+        //========================================================//
+
+        /*                     |
+         *                     |
+         *                    \|/
+         *                     V                                   */
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            // 1. Buscamos el Panel contenedor en el formulario principal (Form1)
+            // 'this.Parent' hace referencia al panel donde está metido este Frame 1
+
+            Control panelPrincipal = this.Parent;
+
+            if (panelPrincipal != null)
+            {
+                // 2. Limpiamos el Frame 1 del panel
+                panelPrincipal.Controls.Clear();
+
+                // 3. Instanciamos el Frame 2 (la pantalla de la venta)
+                Pantalla1 Frame_Inicial = new Pantalla1();
+                Frame_Inicial.Dock = DockStyle.Fill;
+
+                // 4. Agregamos el Frame 2 al panel principal
+                panelPrincipal.Controls.Add(Frame_Inicial);
+            }
+        }
+    }
+}
