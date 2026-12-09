@@ -36,14 +36,14 @@
             panelContenido.Dock = DockStyle.Fill;
             panelContenido.Location = new Point(0, 0);
             panelContenido.Name = "panelContenido";
-            panelContenido.Size = new Size(512, 437);
+            panelContenido.Size = new Size(918, 639);
             panelContenido.TabIndex = 0;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(512, 437);
+            ClientSize = new Size(918, 639);
             Controls.Add(panelContenido);
             Name = "Form1";
             Load += Form1_Load;

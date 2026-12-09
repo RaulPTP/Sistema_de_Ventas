@@ -6,16 +6,18 @@ namespace Proyecto_de_Ventas
         {
             InitializeComponent();
 
+            
+
             // Al iniciar el programa mostramos Pantalla1
             MostrarPantalla(new Pantalla1());
 
-        }
+        }  
 
               //============================================================//
              //                I M P O R T A N T I S I M O  ! ! !          //    
             //                                                            //
            //    RECORDAR QUE FORM 1 PRINCIPALMENTE SE ENCARGA           //
-          //     DE LO QUE ES MOSTRAR LAS PANTALLAS A TRAVS DEL PANEL   //
+          //     DE LO QUE ES MOSTRAR LAS PANTALLAS A TRAVES DEL PANEL   //
          //                                                            //
         //============================================================//
 
@@ -43,6 +45,11 @@ namespace Proyecto_de_Ventas
         {
 
         }
+
+
     }
 }
+ 
+
+
 
